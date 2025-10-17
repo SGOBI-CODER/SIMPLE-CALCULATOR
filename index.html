@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <h1>simple calculator</h1>
+    <form >
+        <table>
+            <tr>
+                <td>    NUMB1 : <input id="one" type="number" placeholder="enter the number 1"required></td>
+            </tr>
+            <tr>
+                <td>    NUMB2 : <input id="two" type="number" placeholder="enter the number 2" required></td>
+            </tr>
+            <tr>
+                <td><button type="button" onclick="sum()">sum</button><button type="button" onclick="sub()">sub</button><button type="button" onclick="mul()">mul</button>
+            <button type="button" onclick="div()">Div</button> <button type="reset"> reset</button> </td>
+            </tr>
+            
+        </table>
+    </form>
+    <h1 id="three">result</h1></div>
+    <script>
+        var input1=document.getElementById("one");
+        var input2=document.getElementById("two");
+        var content=document.getElementById("three");
+        function sum()
+        {
+            content.textContent="result:"+(Number(input1.value)+Number(input2.value));
+        }
+         function sub()
+        {
+            content.textContent="result:"+(Number(input1.value)-Number(input2.value));
+        }
+        function mul()
+        {
+ content.textContent="result:"+(Number(input1.value)*Number(input2.value));
+        }
+        function div()
+        {
+            if(Number(input2.value)<=0)
+            {
+                alert("zero dividion error");
+
+            }
+            else{
+              content.textContent="result:"+(Number(input1.value)/Number(input2.value));}}
+    </script>
+    <style>
+       div{
+        text-emphasis: center;
+        text-align: center;
+        background-color: antiquewhite;
+        display: inline-block;
+        width: 400px;
+        height:365px;
+        color:RED;
+        margin-left: 15px;
+
+       }
+       input{
+        background-color: aqua;
+        color:black;
+        text-align: center;
+    
+
+       }
+       #three{
+        border: solid;
+        border-color: brown;
+        border-width:1px;
+        background-color: white;margin: 15px;
+        text-align: center;
+       }
+       h1{
+        color:red;  
+       }
+       body{
+        background-color: cadetblue; ;
+       }
+       button{
+        padding: 7px 2px;
+        background-color:green;
+        color: WHITE;
+        margin: 1PX;;
+       }
+    </style>
+    
+</body>
+<script>
+
+</script>
+</html>
